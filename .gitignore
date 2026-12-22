@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+# downloaded by get_shares_data.py; not republished here
+data/sp500_shiller_monthly.csv
+# rebuilt by tests.py; repeats yearly share and bond returns taken from the file above
+results/panel_1995_2025.csv
+figures/
